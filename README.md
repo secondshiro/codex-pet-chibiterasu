@@ -6,7 +6,7 @@
 
 ![小照扑花、奔跑、抬头看一寸、刨坑和眯眼笑的五个姿势](previews/poses.png)
 
-**[下载桌面宠物 ZIP](https://github.com/secondshiro/codex-pet-chibiterasu/releases/download/v1.0.0/chibiterasu-pet-v1.0.0.zip)** · [查看完整透明精灵图](chibiterasu/spritesheet.png) · [发行说明](https://github.com/secondshiro/codex-pet-chibiterasu/releases)
+**[下载桌面宠物 ZIP](https://github.com/secondshiro/codex-pet-chibiterasu/releases/download/v1.0.1/chibiterasu-pet-v1.0.1.zip)** · [查看完整透明精灵图](chibiterasu/spritesheet.png) · [发行说明](https://github.com/secondshiro/codex-pet-chibiterasu/releases)
 
 这是以卡普空《大神传》（大神伝 ～小さき太陽～ / Ōkamiden）为原作的**个人非商业同人作品**，非卡普空或 OpenAI 官方产品。
 
@@ -28,6 +28,6 @@
 
 ### 制作与致谢
 
-美术采用 AI 辅助生成、逐帧校对与排版。一寸的暖光剪影与起跳笔触为本版另行绘制。角色及原作相关权利归各自权利人所有。请参阅[使用范围](LICENSE.md)与[卡普空二次创作指南](https://www.capcom-games.com/ja-jp/fan-content-guidelines/)。
+美术采用 AI 辅助生成、逐帧校对与排版。角色及原作相关权利归各自权利人所有。请参阅[使用范围](LICENSE.md)与[卡普空二次创作指南](https://www.capcom-games.com/ja-jp/fan-content-guidelines/)。
 
 感谢 [AkaneTokui / codex-pet-amadeus](https://github.com/AkaneTokui/codex-pet-amadeus) 的发布结构示例。本仓库还改编了它的 [atlas.py](https://github.com/AkaneTokui/codex-pet-amadeus/blob/main/tools/atlas.py)，保留[完整 MIT 许可和署名](tools/LICENSE)。该工具只用于检查和拆装图集，**安装宠物无需运行**。MIT 不涵盖角色、图片或预览。

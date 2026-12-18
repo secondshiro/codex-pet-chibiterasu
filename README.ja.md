@@ -6,7 +6,7 @@
 
 ![花びらを追い、駆け、イッスンを見上げ、穴を掘り、笑うチビテラス](previews/poses.png)
 
-**[デスクトップ版をダウンロード](https://github.com/secondshiro/codex-pet-chibiterasu/releases/download/v1.0.0/chibiterasu-pet-v1.0.0.zip)** · [スプライトシート](chibiterasu/spritesheet.png) · [リリースノート](https://github.com/secondshiro/codex-pet-chibiterasu/releases)
+**[デスクトップ版をダウンロード](https://github.com/secondshiro/codex-pet-chibiterasu/releases/download/v1.0.1/chibiterasu-pet-v1.0.1.zip)** · [スプライトシート](chibiterasu/spritesheet.png) · [リリースノート](https://github.com/secondshiro/codex-pet-chibiterasu/releases)
 
 本作品はカプコンの『大神伝 ～小さき太陽～』を題材に、個人が非営利で制作した**二次創作**です。カプコンおよび OpenAI の公式作品ではありません。
 
@@ -28,6 +28,6 @@ v2 に対応する環境では[原寸 PNG](chibiterasu/spritesheet.png?raw=1)（
 
 ### 制作・クレジット
 
-作画には生成 AI を使用し、各コマを確認して組み立てました。イッスンの光と軌跡は今回のために別々に制作しています。[利用上の注意](LICENSE.md)と[カプコン二次創作ガイドライン](https://www.capcom-games.com/ja-jp/fan-content-guidelines/)をご確認ください。
+作画には生成 AI を使用し、各コマを確認して組み立てました。[利用上の注意](LICENSE.md)と[カプコン二次創作ガイドライン](https://www.capcom-games.com/ja-jp/fan-content-guidelines/)をご確認ください。
 
 公開形式の参考にした [AkaneTokui / codex-pet-amadeus](https://github.com/AkaneTokui/codex-pet-amadeus) に感謝します。任意の検証ツールは[同プロジェクトのコード](https://github.com/AkaneTokui/codex-pet-amadeus/blob/main/tools/atlas.py)を改変したものです。[MIT ライセンス](tools/LICENSE)は画像やキャラクターには適用されません。
