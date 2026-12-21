@@ -6,7 +6,7 @@
 
 ![小照扑花、奔跑、抬头看一寸、刨坑和眯眼笑的五个姿势](previews/poses.png)
 
-**[下载桌面宠物 ZIP](https://github.com/secondshiro/codex-pet-chibiterasu/releases/download/v1.0.1/chibiterasu-pet-v1.0.1.zip)** · [查看完整透明精灵图](chibiterasu/spritesheet.png) · [发行说明](https://github.com/secondshiro/codex-pet-chibiterasu/releases)
+**[下载桌面宠物 ZIP](https://github.com/secondshiro/codex-pet-chibiterasu/releases/download/v1.0.2/chibiterasu-pet-v1.0.2.zip)** · [查看完整透明精灵图](chibiterasu/spritesheet.png) · [发行说明](https://github.com/secondshiro/codex-pet-chibiterasu/releases)
 
 这是以卡普空《大神传》（大神伝 ～小さき太陽～ / Ōkamiden）为原作的**个人非商业同人作品**，非卡普空或 OpenAI 官方产品。
 

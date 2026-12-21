@@ -6,7 +6,7 @@
 
 ![花びらを追い、駆け、イッスンを見上げ、穴を掘り、笑うチビテラス](previews/poses.png)
 
-**[デスクトップ版をダウンロード](https://github.com/secondshiro/codex-pet-chibiterasu/releases/download/v1.0.1/chibiterasu-pet-v1.0.1.zip)** · [スプライトシート](chibiterasu/spritesheet.png) · [リリースノート](https://github.com/secondshiro/codex-pet-chibiterasu/releases)
+**[デスクトップ版をダウンロード](https://github.com/secondshiro/codex-pet-chibiterasu/releases/download/v1.0.2/chibiterasu-pet-v1.0.2.zip)** · [スプライトシート](chibiterasu/spritesheet.png) · [リリースノート](https://github.com/secondshiro/codex-pet-chibiterasu/releases)
 
 本作品はカプコンの『大神伝 ～小さき太陽～』を題材に、個人が非営利で制作した**二次創作**です。カプコンおよび OpenAI の公式作品ではありません。
 

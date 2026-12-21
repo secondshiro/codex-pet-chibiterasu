@@ -6,7 +6,7 @@ A cherry petal drifts past Chibi’s nose. Up comes a paw. By the time you get b
 
 ![Chibiterasu reaching for a petal, running, watching Issun, digging and grinning](previews/poses.png)
 
-**[Download the desktop pet](https://github.com/secondshiro/codex-pet-chibiterasu/releases/download/v1.0.1/chibiterasu-pet-v1.0.1.zip)** · [View the full sprite sheet](chibiterasu/spritesheet.png) · [Release notes](https://github.com/secondshiro/codex-pet-chibiterasu/releases)
+**[Download the desktop pet](https://github.com/secondshiro/codex-pet-chibiterasu/releases/download/v1.0.2/chibiterasu-pet-v1.0.2.zip)** · [View the full sprite sheet](chibiterasu/spritesheet.png) · [Release notes](https://github.com/secondshiro/codex-pet-chibiterasu/releases)
 
 This is an **unofficial, noncommercial fan work** inspired by Capcom’s *Ōkamiden*. It is not made or endorsed by Capcom or OpenAI.
 
